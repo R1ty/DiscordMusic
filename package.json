@@ -1,0 +1,27 @@
+{
+	"author": "rR1ty",
+	"version": "1.0.0",
+	"name": "discord-music",
+	"type": "module",
+	"main": "dist/index.js",
+	"scripts": {
+		"dev": "tsx src/index.ts",
+		"build": "tsc",
+		"start": "node dist/index.js",
+		"typecheck": "tsc --noEmit"
+	},
+	"dependencies": {
+		"@discordjs/voice": "^0.19.2",
+		"discord.js": "^14.26.4",
+		"dotenv": "^17.4.2",
+		"opusscript": "^0.1.1",
+		"prism-media": "^1.3.5",
+		"sodium-native": "^5.1.0",
+		"ytmusic-api": "^5.3.1"
+	},
+	"devDependencies": {
+		"@types/node": "^25.9.1",
+		"tsx": "^4.22.3",
+		"typescript": "^6.0.3"
+	}
+}
